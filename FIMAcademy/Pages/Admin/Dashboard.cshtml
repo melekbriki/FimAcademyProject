@@ -1,0 +1,54 @@
+@page
+@model object
+@{
+ ViewData["Title"] = "Admin Dashboard";
+}
+<div class="app">
+ <aside class="sidebar">
+ <div class="brand">FIM Academy</div>
+ <nav class="nav">
+ <a href="/Admin/Dashboard">Dashboard</a>
+ <a href="/Admin/Students">Students</a>
+ <a href="/Admin/Courses">Courses</a>
+ <a href="/Admin/Enrollments">Enrollments</a>
+ <a href="/Admin/Grades">Grades</a>
+ <a href="/Admin/Reports">Reports</a>
+ <a href="/Admin/Settings">Settings</a>
+ </nav>
+ <div class="mt-auto" style="margin-top:1rem;color:#9ca3af;font-size:.875rem">Logged in as Admin</div>
+ </aside>
+ <div class="container">
+ <header class="topbar">
+ <div style="display:flex;align-items:center;gap:1rem;padding-left:1rem"><h2>Dashboard</h2></div>
+ <div class="user" style="padding-right:1rem"><div class="avatar">AD</div><div>Admin</div></div>
+ </header>
+ <main class="content" style="padding:1.25rem">
+ <div class="row" style="margin-bottom:1rem">
+ <div class="card summary-card" style="max-width:220px">
+ <h3>Total Students</h3>
+ <div class="value" id="total-students">--</div>
+ </div>
+ <div class="card summary-card" style="max-width:220px">
+ <h3>Total Courses</h3>
+ <div class="value" id="total-courses">--</div>
+ </div>
+ <div class="card summary-card" style="max-width:220px">
+ <h3>Total Enrollments</h3>
+ <div class="value" id="total-enrollments">--</div>
+ </div>
+ </div>
+ <div class="card">
+ <h3>Latest Student Registrations</h3>
+ <table class="table" id="latest-registrations">
+ <thead><tr><th>Name</th><th>Email</th><th>Date of Birth</th><th>Contact</th></tr></thead>
+ <tbody>
+ <tr><td>Alice Johnson</td><td>alice@example.com</td><td>1998-04-12</td><td>+1555-1234</td></tr>
+ <tr><td>Bob Smith</td><td>bob@example.com</td><td>2000-09-20</td><td>+1555-5678</td></tr>
+ </tbody>
+ </table>
+ </div>
+ <div class="footer">© FIM Academy</div>
+ </main>
+ </div>
+</div>
+<link rel="stylesheet" href="/css/dashboard.css">

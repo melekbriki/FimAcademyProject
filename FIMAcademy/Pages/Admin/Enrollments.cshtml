@@ -1,0 +1,45 @@
+@page
+@model object
+@{
+ ViewData["Title"] = "Enrollments";
+}
+<div class="app">
+ <aside class="sidebar">
+ <div class="brand">FIM Academy</div>
+ <nav class="nav">
+ <a href="/Admin/Dashboard">Dashboard</a>
+ <a href="/Admin/Students">Students</a>
+ <a href="/Admin/Courses">Courses</a>
+ <a href="/Admin/Enrollments">Enrollments</a>
+ <a href="/Admin/Grades">Grades</a>
+ <a href="/Admin/Reports">Reports</a>
+ </nav>
+ </aside>
+ <div class="container">
+ <header class="topbar">
+ <div style="display:flex;align-items:center;gap:1rem;padding-left:1rem"><h2>Enrollments</h2></div>
+ <div class="user" style="padding-right:1rem"><div class="avatar">AD</div><div>Admin</div></div>
+ </header>
+ <main class="content" style="padding:1.25rem">
+ <div class="card" style="margin-bottom:1rem">
+ <h3>Enroll Student</h3>
+ <form class="form-grid" id="enroll-form">
+ <select class="input" id="select-student"><option>Select Student</option></select>
+ <select class="input" id="select-course"><option>Select Course</option></select>
+ <div><button class="btn btn-primary" type="button">Enroll</button></div>
+ </form>
+ </div>
+ <div class="card">
+ <h3>Enrollments</h3>
+ <table class="table" id="enrollments-table">
+ <thead><tr><th>Course</th><th>Student</th><th>Date</th></tr></thead>
+ <tbody>
+ <tr><td>Math101</td><td>Alice Johnson</td><td>2025-02-01</td></tr>
+ </tbody>
+ </table>
+ </div>
+ <div class="footer">© FIM Academy</div>
+ </main>
+ </div>
+</div>
+<link rel="stylesheet" href="/css/dashboard.css">

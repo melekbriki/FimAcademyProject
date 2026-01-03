@@ -1,0 +1,51 @@
+@page
+@model object
+@{
+ ViewData["Title"] = "Manage Students";
+}
+<div class="app">
+ <aside class="sidebar">
+ <div class="brand">FIM Academy</div>
+ <nav class="nav">
+ <a href="/Admin/Dashboard">Dashboard</a>
+ <a href="/Admin/Students">Students</a>
+ <a href="/Admin/Courses">Courses</a>
+ <a href="/Admin/Enrollments">Enrollments</a>
+ <a href="/Admin/Grades">Grades</a>
+ <a href="/Admin/Reports">Reports</a>
+ <a href="/Admin/Settings">Settings</a>
+ </nav>
+ </aside>
+ <div class="container">
+ <header class="topbar">
+ <div style="display:flex;align-items:center;gap:1rem;padding-left:1rem"><h2>Students</h2></div>
+ <div class="user" style="padding-right:1rem"><div class="avatar">AD</div><div>Admin</div></div>
+ </header>
+ <main class="content" style="padding:1.25rem">
+ <div class="card" style="margin-bottom:1rem">
+ <h3>Students</h3>
+ <table class="table">
+ <thead><tr><th>Name</th><th>Email</th><th>DOB</th><th>Contact</th><th>Actions</th></tr></thead>
+ <tbody id="students-table">
+ <tr><td>Alice Johnson</td><td>alice@example.com</td><td>1998-04-12</td><td>+1555-1234</td><td class="actions"><button class="btn btn-ghost">Edit</button><button class="btn btn-ghost">Delete</button></td></tr>
+ </tbody>
+ </table>
+ </div>
+ <div class="card">
+ <h3>Add Student</h3>
+ <form id="add-student-form" class="form-grid">
+ <input class="input" placeholder="First Name" id="firstName" />
+ <input class="input" placeholder="Last Name" id="lastName" />
+ <input class="input" placeholder="Email" id="email" />
+ <input class="input" placeholder="Date of Birth" id="dob" type="date" />
+ <input class="input" placeholder="Contact" id="contact" />
+ <div>
+ <button class="btn btn-primary" type="button">Add Student</button>
+ </div>
+ </form>
+ </div>
+ <div class="footer">© FIM Academy</div>
+ </main>
+ </div>
+</div>
+<link rel="stylesheet" href="/css/dashboard.css">

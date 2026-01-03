@@ -1,0 +1,35 @@
+@page
+@model object
+@{
+ ViewData["Title"] = "Profile";
+}
+<div class="app">
+ <aside class="sidebar">
+ <div class="brand">FIM Academy</div>
+ <nav class="nav">
+ <a href="/Student/Profile">My Profile</a>
+ <a href="/Student/Courses">My Courses</a>
+ <a href="/Student/Grades">My Grades</a>
+ </nav>
+ </aside>
+ <div class="container">
+ <header class="topbar">
+ <div style="display:flex;align-items:center;gap:1rem;padding-left:1rem"><h2>Profile</h2></div>
+ <div class="user" style="padding-right:1rem"><div class="avatar">ST</div><div>Student</div></div>
+ </header>
+ <main class="content" style="padding:1.25rem">
+ <div class="card">
+ <h3>Student Info</h3>
+ <div id="student-info">
+ <p><strong>Name:</strong> <span id="s-name">Student Name</span></p>
+ <p><strong>Email:</strong> <span id="s-email">student@example.com</span></p>
+ <p><strong>DOB:</strong> <span id="s-dob">1999-01-01</span></p>
+ <p><strong>Contact:</strong> <span id="s-contact">+1555-0000</span></p>
+ </div>
+ <button class="btn btn-primary">Edit Profile</button>
+ </div>
+ <div class="footer">© FIM Academy</div>
+ </main>
+ </div>
+</div>
+<link rel="stylesheet" href="/css/dashboard.css">
